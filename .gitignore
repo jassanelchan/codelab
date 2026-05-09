@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+venv/
+.venv/
+*.ipynb_checkpoints/
+
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+renv/library/
+renv/staging/
+
+# Data files (keep small reference data, ignore large datasets)
+data/*.fastq
+data/*.fastq.gz
+data/*.fq
+data/*.fq.gz
+data/*.bam
+data/*.bai
+data/*.sam
+data/*.vcf
+data/*.vcf.gz
+data/*.tbi
+data/*.cram
+data/*.sra
+# But keep a readme in data/
+!data/README.md
+!data/*.bed
+!data/*.gtf
+!data/*.gff
+
+# OS
+.DS_Store
+Thumbs.db
+*~
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Conda
+*.env
